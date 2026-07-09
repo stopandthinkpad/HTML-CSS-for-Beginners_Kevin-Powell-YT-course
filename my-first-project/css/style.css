@@ -9,7 +9,7 @@ header {
 }
 
 h1 {
-    font-size: 7.5rem;
+    font-size: 4rem;
     text-align: center;
     color: #4676a9;
 }
@@ -26,4 +26,5 @@ footer {
     background-color: #22466c;
     color: #ffffff;
     text-align: center;
+    padding: 10px;
 }
